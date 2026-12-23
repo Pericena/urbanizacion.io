@@ -18,7 +18,7 @@ export function VisitForm({ whatsapp, siteName }: { whatsapp: string | null; sit
     if (whatsapp) return void window.open(whatsappUrl(whatsapp, message), "_blank", "noopener,noreferrer");
     try {
       await navigator.clipboard.writeText(message);
-      setStatus("Mensaje copiado. Aún no hay un número publicado: guárdelo y envíelo al equipo.");
+      setStatus("Mensaje copiado. Péguelo en un correo o mensaje a nuestras redes (ver Contacto).");
     } catch {
       setStatus(message);
     }

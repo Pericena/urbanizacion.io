@@ -4,7 +4,7 @@ const id = (prefix: string) => z.string().regex(new RegExp(`^${prefix}-[a-z0-9-]
 const text = z.string().min(1);
 const nullableText = text.nullable();
 
-export const siteSchema = z.object({ id: id("site"), name: text, shortName: text, tagline: text, description: text, locale: text, language: text });
+export const siteSchema = z.object({ id: id("site"), name: text, shortName: text, tagline: text, developer: text, description: text, locale: text, language: text });
 const logo = z.object({ src: text, width: z.number(), height: z.number() });
 export const brandingSchema = z.object({ id: id("brand"), logo, logoOnDark: logo, ogImage: text });
 export const navigationSchema = z.object({

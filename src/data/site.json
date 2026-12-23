@@ -3,7 +3,8 @@
   "name": "Urbanización La Esperanza",
   "shortName": "La Esperanza",
   "tagline": "Un lugar para echar raíces",
-  "description": "Urbanización La Esperanza: terrenos en un entorno verde. Conozca el proyecto, mire las fotografías aéreas y solicite información.",
+  "description": "Urbanización La Esperanza, en Santa Cruz, Bolivia: un proyecto de San Antonio Inmobiliaria. Fotografías, mapa del lugar y consulta de terrenos.",
   "locale": "es_BO",
-  "language": "es"
+  "language": "es",
+  "developer": "San Antonio Inmobiliaria"
 }

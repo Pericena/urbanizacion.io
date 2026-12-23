@@ -1,12 +1,310 @@
 {
   "categories": [
-    { "id": "gallery-cat-001", "name": "Terreno y caminos" },
-    { "id": "gallery-cat-002", "name": "Entorno" }
+    {
+      "id": "gallery-cat-001",
+      "name": "Vistas aéreas"
+    },
+    {
+      "id": "gallery-cat-003",
+      "name": "Calles y obras"
+    },
+    {
+      "id": "gallery-cat-004",
+      "name": "Terrenos"
+    },
+    {
+      "id": "gallery-cat-005",
+      "name": "Naturaleza"
+    }
   ],
   "items": [
-    { "id": "gallery-img-001", "type": "image", "categoryId": "gallery-cat-001", "src": "/images/gallery/aerea-caminos-y-lotes.webp", "width": 1600, "height": 900, "title": "Caminos entre las áreas despejadas", "description": "Vista aérea de los caminos abiertos y la vegetación.", "alt": "Vista aérea de un terreno despejado con caminos de tierra, árboles y campos verdes", "featured": true },
-    { "id": "gallery-img-002", "type": "image", "categoryId": "gallery-cat-001", "src": "/images/gallery/aerea-terreno-y-vecindario.webp", "width": 1600, "height": 900, "title": "Terreno y vecindario", "description": "El terreno despejado junto a viviendas cercanas.", "alt": "Vista aérea de un terreno con caminos, junto a casas de techos rojos", "featured": true },
-    { "id": "gallery-img-003", "type": "image", "categoryId": "gallery-cat-002", "src": "/images/gallery/aerea-entorno-urbano.webp", "width": 1600, "height": 900, "title": "La ciudad en el horizonte", "description": "El entorno verde con edificaciones a lo lejos.", "alt": "Vista aérea de vegetación densa y un terreno despejado, con una ciudad al fondo", "featured": true },
-    { "id": "gallery-img-004", "type": "image", "categoryId": "gallery-cat-002", "src": "/images/gallery/aerea-panorama-accesos.webp", "width": 1600, "height": 900, "title": "Panorama de la zona", "description": "Vías de tierra, viviendas y vegetación de la zona.", "alt": "Panorama aéreo de calles de tierra, casas y bosque hasta el horizonte", "featured": true }
+    {
+      "id": "gallery-img-001",
+      "type": "image",
+      "categoryId": "gallery-cat-001",
+      "src": "/images/gallery/aerea-caminos-y-lotes.webp",
+      "width": 1600,
+      "height": 900,
+      "title": "Caminos entre las áreas despejadas",
+      "description": "Vista aérea de los caminos abiertos y la vegetación.",
+      "alt": "Vista aérea de un terreno despejado con caminos de tierra, árboles y campos verdes",
+      "featured": true
+    },
+    {
+      "id": "gallery-img-002",
+      "type": "image",
+      "categoryId": "gallery-cat-001",
+      "src": "/images/gallery/aerea-terreno-y-vecindario.webp",
+      "width": 1600,
+      "height": 900,
+      "title": "Terreno y vecindario",
+      "description": "El terreno despejado junto a viviendas cercanas.",
+      "alt": "Vista aérea de un terreno con caminos, junto a casas de techos rojos",
+      "featured": true
+    },
+    {
+      "id": "gallery-img-003",
+      "type": "image",
+      "categoryId": "gallery-cat-001",
+      "src": "/images/gallery/aerea-entorno-urbano.webp",
+      "width": 1600,
+      "height": 900,
+      "title": "La ciudad en el horizonte",
+      "description": "El entorno verde con edificaciones a lo lejos.",
+      "alt": "Vista aérea de vegetación densa y un terreno despejado, con una ciudad al fondo",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-004",
+      "type": "image",
+      "categoryId": "gallery-cat-001",
+      "src": "/images/gallery/aerea-panorama-accesos.webp",
+      "width": 1600,
+      "height": 900,
+      "title": "Panorama de la zona",
+      "description": "Vías de tierra, viviendas y vegetación de la zona.",
+      "alt": "Panorama aéreo de calles de tierra, casas y bosque hasta el horizonte",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-005",
+      "type": "image",
+      "categoryId": "gallery-cat-003",
+      "src": "/images/gallery/foto-005.webp",
+      "width": 1600,
+      "height": 720,
+      "title": "Nivelado de calles",
+      "description": "Nivelado de calles en Urbanización La Esperanza.",
+      "alt": "Motoniveladora nivelando una calle de tierra",
+      "featured": true
+    },
+    {
+      "id": "gallery-img-006",
+      "type": "image",
+      "categoryId": "gallery-cat-003",
+      "src": "/images/gallery/foto-006.webp",
+      "width": 720,
+      "height": 1600,
+      "title": "Calle recién nivelada",
+      "description": "Calle recién nivelada en Urbanización La Esperanza.",
+      "alt": "Calle de tierra recta recién nivelada entre campos verdes",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-007",
+      "type": "image",
+      "categoryId": "gallery-cat-003",
+      "src": "/images/gallery/foto-007.webp",
+      "width": 1600,
+      "height": 720,
+      "title": "Maquinaria en el terreno",
+      "description": "Maquinaria en el terreno en Urbanización La Esperanza.",
+      "alt": "Motoniveladora trabajando junto a un campo con árboles",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-008",
+      "type": "image",
+      "categoryId": "gallery-cat-003",
+      "src": "/images/gallery/foto-008.webp",
+      "width": 720,
+      "height": 1600,
+      "title": "Acceso entre campos",
+      "description": "Acceso entre campos en Urbanización La Esperanza.",
+      "alt": "Calle de tierra con huellas de maquinaria",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-009",
+      "type": "image",
+      "categoryId": "gallery-cat-003",
+      "src": "/images/gallery/foto-009.webp",
+      "width": 720,
+      "height": 1600,
+      "title": "Calle junto a un muro",
+      "description": "Calle junto a un muro en Urbanización La Esperanza.",
+      "alt": "Calle de tierra nivelada junto a un muro",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-010",
+      "type": "image",
+      "categoryId": "gallery-cat-003",
+      "src": "/images/gallery/foto-010.webp",
+      "width": 720,
+      "height": 1600,
+      "title": "Trabajos de apertura",
+      "description": "Trabajos de apertura en Urbanización La Esperanza.",
+      "alt": "Calle en obra con maquinaria al fondo",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-011",
+      "type": "image",
+      "categoryId": "gallery-cat-003",
+      "src": "/images/gallery/foto-011.webp",
+      "width": 720,
+      "height": 1600,
+      "title": "Calle hacia el horizonte",
+      "description": "Calle hacia el horizonte en Urbanización La Esperanza.",
+      "alt": "Calle de tierra ancha que llega hasta el horizonte",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-012",
+      "type": "image",
+      "categoryId": "gallery-cat-004",
+      "src": "/images/gallery/foto-012.webp",
+      "width": 1600,
+      "height": 1200,
+      "title": "Terreno despejado",
+      "description": "Terreno despejado en Urbanización La Esperanza.",
+      "alt": "Terreno llano despejado con árboles bajo un cielo azul",
+      "featured": true
+    },
+    {
+      "id": "gallery-img-013",
+      "type": "image",
+      "categoryId": "gallery-cat-004",
+      "src": "/images/gallery/foto-013.webp",
+      "width": 1600,
+      "height": 1200,
+      "title": "Árbol en medio del campo",
+      "description": "Árbol en medio del campo en Urbanización La Esperanza.",
+      "alt": "Árbol frondoso en un terreno despejado",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-014",
+      "type": "image",
+      "categoryId": "gallery-cat-004",
+      "src": "/images/gallery/foto-014.webp",
+      "width": 1600,
+      "height": 720,
+      "title": "Lote junto al muro",
+      "description": "Lote junto al muro en Urbanización La Esperanza.",
+      "alt": "Terreno despejado junto a un muro y palmeras",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-015",
+      "type": "image",
+      "categoryId": "gallery-cat-004",
+      "src": "/images/gallery/foto-015.webp",
+      "width": 1600,
+      "height": 1198,
+      "title": "Bosque al borde del terreno",
+      "description": "Bosque al borde del terreno en Urbanización La Esperanza.",
+      "alt": "Árboles altos junto a un terreno despejado",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-016",
+      "type": "image",
+      "categoryId": "gallery-cat-005",
+      "src": "/images/gallery/foto-016.webp",
+      "width": 1600,
+      "height": 720,
+      "title": "Tajibo en flor",
+      "description": "Tajibo en flor en Urbanización La Esperanza.",
+      "alt": "Árboles de flores rosadas junto a un terreno",
+      "featured": true
+    },
+    {
+      "id": "gallery-img-017",
+      "type": "image",
+      "categoryId": "gallery-cat-003",
+      "src": "/images/gallery/foto-017.webp",
+      "width": 1198,
+      "height": 1600,
+      "title": "Camino entre árboles",
+      "description": "Camino entre árboles en Urbanización La Esperanza.",
+      "alt": "Camino de tierra removida bajo dos árboles grandes",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-018",
+      "type": "image",
+      "categoryId": "gallery-cat-004",
+      "src": "/images/gallery/foto-018.webp",
+      "width": 1600,
+      "height": 1200,
+      "title": "Sombra y palmeras",
+      "description": "Sombra y palmeras en Urbanización La Esperanza.",
+      "alt": "Terreno con palmeras y árboles de copa amplia",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-019",
+      "type": "image",
+      "categoryId": "gallery-cat-003",
+      "src": "/images/gallery/foto-019.webp",
+      "width": 1198,
+      "height": 1600,
+      "title": "Apertura de camino",
+      "description": "Apertura de camino en Urbanización La Esperanza.",
+      "alt": "Camino ancho en obra con una persona caminando a lo lejos",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-020",
+      "type": "image",
+      "categoryId": "gallery-cat-004",
+      "src": "/images/gallery/foto-020.webp",
+      "width": 1600,
+      "height": 1200,
+      "title": "Campo abierto",
+      "description": "Campo abierto en Urbanización La Esperanza.",
+      "alt": "Terreno despejado con palmeras y nubes",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-021",
+      "type": "image",
+      "categoryId": "gallery-cat-004",
+      "src": "/images/gallery/foto-021.webp",
+      "width": 1600,
+      "height": 1200,
+      "title": "Terreno con árboles",
+      "description": "Terreno con árboles en Urbanización La Esperanza.",
+      "alt": "Terreno con árboles y palmera junto a una calle de tierra",
+      "featured": true
+    },
+    {
+      "id": "gallery-img-022",
+      "type": "image",
+      "categoryId": "gallery-cat-005",
+      "src": "/images/gallery/foto-022.webp",
+      "width": 1600,
+      "height": 720,
+      "title": "Árboles y palmeras",
+      "description": "Árboles y palmeras en Urbanización La Esperanza.",
+      "alt": "Tronco grande y palmeras sobre pasto verde",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-023",
+      "type": "image",
+      "categoryId": "gallery-cat-004",
+      "src": "/images/gallery/foto-023.webp",
+      "width": 1600,
+      "height": 1200,
+      "title": "Calle y lotes",
+      "description": "Calle y lotes en Urbanización La Esperanza.",
+      "alt": "Calle trazada junto a terrenos despejados",
+      "featured": false
+    },
+    {
+      "id": "gallery-img-024",
+      "type": "image",
+      "categoryId": "gallery-cat-005",
+      "src": "/images/gallery/foto-024.webp",
+      "width": 1600,
+      "height": 720,
+      "title": "Atardecer en La Esperanza",
+      "description": "Atardecer en La Esperanza en Urbanización La Esperanza.",
+      "alt": "Puesta de sol sobre los terrenos y una calle de tierra",
+      "featured": true
+    }
   ]
 }

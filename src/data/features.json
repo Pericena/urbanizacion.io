@@ -1,8 +1,36 @@
 {
   "items": [
-    { "id": "feature-001", "title": "Entorno verde", "text": "Árboles y vegetación abundante dentro y alrededor del terreno.", "icon": "bx-leaf", "source": "image", "published": true },
-    { "id": "feature-002", "title": "Caminos abiertos", "text": "En las vistas aéreas se distinguen caminos de tierra entre las áreas despejadas.", "icon": "bx-trip", "source": "image", "published": true },
-    { "id": "feature-003", "title": "Terreno llano", "text": "El paisaje fotografiado es plano, con horizonte abierto.", "icon": "bx-landscape", "source": "image", "published": true },
-    { "id": "feature-004", "title": "Vecindario en formación", "text": "Hay viviendas y construcciones en las cercanías.", "icon": "bx-home-heart", "source": "image", "published": true }
+    {
+      "id": "feature-001",
+      "title": "Entorno verde",
+      "text": "Árboles y vegetación abundante dentro y alrededor del terreno.",
+      "icon": "bx-leaf",
+      "source": "image",
+      "published": true
+    },
+    {
+      "id": "feature-002",
+      "title": "Calles en obra",
+      "text": "Las fotografías muestran calles de tierra abiertas y maquinaria nivelándolas.",
+      "icon": "bx-trip",
+      "source": "image",
+      "published": true
+    },
+    {
+      "id": "feature-003",
+      "title": "Terreno llano",
+      "text": "El paisaje fotografiado es plano, con horizonte abierto.",
+      "icon": "bx-landscape",
+      "source": "image",
+      "published": true
+    },
+    {
+      "id": "feature-004",
+      "title": "Vecindario en formación",
+      "text": "Hay viviendas y construcciones en las cercanías.",
+      "icon": "bx-home-heart",
+      "source": "image",
+      "published": true
+    }
   ]
 }

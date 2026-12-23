@@ -8,7 +8,7 @@ import { Footer, JsonLd, WhatsAppFloat } from "@/components/blocks";
 import { Splash, splashScript } from "@/components/splash";
 import { BackToTop } from "@/components/back-to-top";
 import { Header, MobileBar } from "@/components/header";
-import { branding, contact, navigation, site, social } from "@/lib/data";
+import { branding, contact, location, navigation, site, social } from "@/lib/data";
 import { siteUrl } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: site.description,
   applicationName: site.name,
   authors: [{ name: site.name }],
-  publisher: site.name,
+  publisher: site.developer,
   category: "Bienes raíces",
   robots: { index: true, follow: true, googleBot: { "max-image-preview": "large", "max-snippet": -1 } },
 };
@@ -32,7 +32,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body>
         <Splash logo="/images/branding/isotipo.svg" name={site.name} tagline={site.tagline} />
         <a href="#contenido" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-full focus:bg-white focus:px-4 focus:py-2">Saltar al contenido</a>
-        <JsonLd data={{ "@context": "https://schema.org", "@type": "Organization", name: site.name, url: siteUrl, logo: `${siteUrl}${branding.logo.src}`, ...(contact.phone && { telephone: contact.phone }), ...(contact.email && { email: contact.email }), ...(social.length && { sameAs: social.map((s) => s.url) }) }} />
+        <JsonLd data={{ "@context": "https://schema.org", "@type": "Organization", name: site.name, parentOrganization: { "@type": "Organization", name: site.developer }, url: siteUrl, logo: `${siteUrl}${branding.logo.src}`, ...(contact.phone && { telephone: contact.phone }), ...(contact.email && { email: contact.email }), ...(location.coordinates && { location: { "@type": "Place", address: { "@type": "PostalAddress", addressRegion: location.department, addressCountry: "BO" }, geo: { "@type": "GeoCoordinates", latitude: location.coordinates.lat, longitude: location.coordinates.lng } } }), ...(social.length && { sameAs: social.map((s) => s.url) }) }} />
         <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: site.name, alternateName: site.shortName, url: siteUrl, inLanguage: site.language }} />
         <Header items={navigation} logo={branding.logo} siteName={site.name} />
         <main id="contenido">{children}</main>

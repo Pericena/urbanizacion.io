@@ -1,6 +1,6 @@
 import { ConsultButton, PageHero } from "@/components/blocks";
 import { Card, Section } from "@/components/ui";
-import { about } from "@/lib/data";
+import { about, site } from "@/lib/data";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata("/nosotros");
@@ -12,6 +12,10 @@ export default function Page() {
     <>
       <PageHero title="Nosotros" intro={about.presentation.text} imageId={about.heroImageId} path="/nosotros" />
       <Section>
+        <Card className="mb-8 text-center">
+          <p className="text-muted">Desarrolla este proyecto inmobiliario</p>
+          <p className="mt-1 text-2xl font-bold tracking-wide text-brand uppercase">{site.developer}</p>
+        </Card>
         {sections.length > 0 && (
           <div className="grid gap-6 md:grid-cols-2">
             {sections.map((s) => <Card key={s.id}><h2 className="text-2xl font-semibold">{s.title}</h2><p className="mt-3 text-muted">{s.text}</p></Card>)}

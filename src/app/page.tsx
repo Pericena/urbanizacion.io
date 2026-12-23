@@ -19,6 +19,7 @@ export default function Home() {
         <Image src={hero.src} alt={hero.alt} fill priority sizes="100vw" className="object-cover" />
         <div className="absolute inset-0 bg-linear-to-t from-[#16241a]/90 via-[#16241a]/45 to-transparent" />
         <Container className="hero-text relative pb-12 text-white sm:pb-20">
+          <p className="mb-3 text-sm font-bold tracking-widest text-accent uppercase">Un proyecto de {site.developer}</p>
           <h1 className="max-w-3xl text-5xl font-semibold sm:text-7xl">{site.name}</h1>
           <p className="mt-4 max-w-xl text-lg text-white/90">{site.tagline}. Terrenos en un entorno verde, para construir su hogar o invertir en el futuro.</p>
           <div className="mt-8 flex flex-wrap gap-3">

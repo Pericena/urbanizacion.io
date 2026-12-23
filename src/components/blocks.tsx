@@ -80,15 +80,10 @@ export function ContactDetails() {
         ))}
       </ul>
       {social.length > 0 && (
-        <ul className="mt-4 flex gap-3">
-          {social.map((s) => (
-            <li key={s.id}>
-              <a href={s.url} target="_blank" rel="noopener noreferrer" aria-label={s.name} className="grid size-11 place-items-center rounded-full border border-line">
-                <i className={`bx ${s.icon} text-2xl`} aria-hidden />
-              </a>
-            </li>
-          ))}
-        </ul>
+        <div className="mt-4">
+          <p className="mb-2 text-sm text-muted">Síganos</p>
+          <SocialLinks />
+        </div>
       )}
     </Card>
   );
@@ -146,11 +141,27 @@ export function LocationBlock() {
       </Card>
       {c && (
         <div>
-          <MapFrame lat={c.lat} lng={c.lng} span={0.01} marker title={`Mapa de ${site.name}`} />
-          <a className="mt-2 inline-block font-bold underline" href={`https://www.google.com/maps/search/?api=1&query=${c.lat},${c.lng}`} target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>
+          <iframe title={`Mapa de ${site.name}`} loading="lazy" className="h-80 w-full rounded-3xl border border-line" src={`https://maps.google.com/maps?q=${c.lat}%2C${c.lng}&z=17&hl=es&output=embed`} />
+          <a className="mt-3 inline-flex min-h-12 items-center gap-2 rounded-full bg-accent px-6 font-bold text-ink" href={`https://www.google.com/maps/dir/?api=1&destination=${c.lat},${c.lng}`} target="_blank" rel="noopener noreferrer">
+            <i className="bx bx-navigation text-xl" aria-hidden /> Cómo llegar
+          </a>
         </div>
       )}
     </div>
+  );
+}
+
+export function SocialLinks({ tone = "light" }: { tone?: "light" | "dark" }) {
+  return (
+    <ul className="flex flex-wrap gap-3">
+      {social.map((s) => (
+        <li key={s.id}>
+          <a href={s.url} target="_blank" rel="noopener noreferrer" aria-label={s.name} title={s.name} className={`grid size-12 place-items-center rounded-full border ${tone === "dark" ? "border-white/25 hover:bg-white hover:text-ink" : "border-line hover:border-brand hover:bg-brand hover:text-white"}`}>
+            <i className={`bx ${s.icon} text-2xl`} aria-hidden />
+          </a>
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -161,6 +172,9 @@ export function Footer() {
         <div>
           <Image src={branding.logoOnDark.src} width={branding.logoOnDark.width} height={branding.logoOnDark.height} alt={site.name} className="h-14 w-auto" unoptimized={!process.env.NEXT_PUBLIC_BASE_PATH} />
           <p className="mt-4 max-w-md text-white/75">{site.tagline}. Información sujeta a confirmación antes de cualquier compra.</p>
+          <p className="mt-4 text-sm text-white/75">Desarrolla este proyecto inmobiliario:<br /><strong className="text-base tracking-wide text-accent uppercase">{site.developer}</strong></p>
+          {contact.email && <a className="mt-3 inline-block break-all underline" href={`mailto:${contact.email}`}>{contact.email}</a>}
+          <div className="mt-4"><SocialLinks tone="dark" /></div>
         </div>
         <nav aria-label="Pie de página">
           <ul className="grid grid-cols-2 gap-2">
