@@ -1,0 +1,11 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+out/
+# material original y notas internas: no se publican
+/*.jfif
+/*.jpeg
+/*.pdf
+docs/AUDITORIA_ARCHIVOS.md

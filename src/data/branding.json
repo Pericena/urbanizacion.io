@@ -1,0 +1,6 @@
+{
+  "id": "brand-001",
+  "logo": { "src": "/images/branding/logo-horizontal.svg", "width": 433, "height": 120 },
+  "logoOnDark": { "src": "/images/branding/logo-on-dark.svg", "width": 433, "height": 120 },
+  "ogImage": "/images/branding/og-image.webp"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "location-001",
+  "country": null,
+  "department": null,
+  "province": null,
+  "municipality": null,
+  "zone": null,
+  "address": null,
+  "coordinates": null,
+  "references": [],
+  "access": [],
+  "internalNotes": "Inferencia sin confirmar (no se publica): las fotografías sugieren tierras bajas tropicales con una ciudad al fondo, posiblemente Santa Cruz, Bolivia.",
+  "reference": {
+    "lat": -17.7833,
+    "lng": -63.1821,
+    "label": "Mapa de referencia: ciudad de Santa Cruz de la Sierra. No señala la ubicación del terreno."
+  }
+}

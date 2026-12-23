@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #46734d;
+  --color-brand-soft: #7ea67c;
+  --color-brand-deep: #477306;
+  --color-earth: #594507;
+  --color-accent: #f29422;
+  --color-canvas: #f8faf7;
+  --color-ink: #26352a;
+  --color-muted: #647067;
+  --color-line: #e5eae4;
+  --font-display: "Fraunces Variable", Georgia, serif;
+  --font-sans: "Manrope Variable", system-ui, sans-serif;
+  --shadow-soft: 0 18px 40px -24px rgb(38 53 42 / 0.35);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { background: var(--color-canvas); color: var(--color-ink); font-family: var(--font-sans); }
+  h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; }
+  :focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+  button, summary { cursor: pointer; }
+}
+
+dialog::backdrop { background: rgb(17 26 19 / 0.92); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* ---------- Efectos y transiciones ----------
+   Solo CSS. Con "reducir movimiento" activado se desactivan (regla de arriba). */
+@keyframes rise { from { opacity: 0; translate: 0 24px; } }
+@keyframes fade { from { opacity: 0; } }
+@keyframes drop { from { opacity: 0; translate: 0 -12px; } }
+@keyframes zoom-out { from { scale: 1.14; } }
+@keyframes ring { from { box-shadow: 0 0 0 0 rgb(31 122 77 / 0.55); } to { box-shadow: 0 0 0 18px rgb(31 122 77 / 0); } }
+
+/* Transición entre páginas */
+.page-enter { animation: fade 0.45s ease-out backwards; }
+
+/* Portada */
+.hero > img { animation: zoom-out 2.4s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+.hero-text > * { animation: rise 0.8s ease-out backwards; }
+.hero-text > :nth-child(2) { animation-delay: 0.15s; }
+.hero-text > :nth-child(3) { animation-delay: 0.3s; }
+
+/* Aparición al desplazarse (si el navegador no lo soporta, el contenido se ve normal) */
+@supports (animation-timeline: view()) {
+  main section > div > *:not(dialog) {
+    animation: rise linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 30%;
+  }
+}
+
+/* Botones, enlaces y tarjetas */
+a, button, summary, input, select, details {
+  transition: opacity 0.25s, color 0.2s, background-color 0.2s, border-color 0.2s, box-shadow 0.25s, translate 0.25s, scale 0.15s;
+}
+@media (hover: hover) {
+  main :is(a, button).rounded-full:hover { translate: 0 -2px; box-shadow: var(--shadow-soft); }
+  main a:is(.rounded-3xl, .rounded-2xl):hover, main details:hover { translate: 0 -4px; box-shadow: var(--shadow-soft); }
+  main a i.bx { transition: scale 0.25s; }
+  main a:hover i.bx { scale: 1.18; }
+}
+:is(a, button).rounded-full:active { scale: 0.96; }
+
+/* Menú móvil, barra inferior y WhatsApp */
+#menu-movil { animation: drop 0.25s ease-out; }
+nav[aria-label="Accesos rápidos"] { animation: rise 0.5s ease-out backwards; }
+a[aria-label*="WhatsApp"].fixed { animation: ring 1.6s ease-out 1s 3; }
+
+/* Vista ampliada y preguntas */
+dialog[open], dialog[open]::backdrop { animation: fade 0.25s ease-out; }
+dialog[open] img { animation: rise 0.35s ease-out; }
+details[open] > p { animation: drop 0.3s ease-out; }
+
+/* Barra de avance de lectura bajo el encabezado */
+.scroll-progress { display: none; }
+@supports (animation-timeline: scroll()) {
+  .scroll-progress { display: block; position: absolute; inset: auto 0 -1px; height: 3px; background: var(--color-accent); transform-origin: left; animation: progress linear both; animation-timeline: scroll(); }
+}
+@keyframes progress { from { scale: 0 1; } }
+
+/* Skeleton: brillo detrás de cada foto mientras carga */
+@keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+.shimmer, :not(dialog *):has(> img[data-nimg="fill"]) {
+  background: linear-gradient(100deg, var(--color-line) 40%, #f4f7f2 50%, var(--color-line) 60%) 0 0 / 200% 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+.hero { background: var(--color-ink) !important; animation: none !important; }
+
+/* Pantalla de bienvenida */
+.splash { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.4rem; text-align: center; background: var(--color-canvas); animation: splash-out 0.45s ease 1.2s forwards; }
+html[data-seen] .splash { display: none; }
+.splash img { width: 7rem; height: 7rem; animation: rise 0.6s ease-out backwards; }
+.splash-bar { margin-top: 1.2rem; width: 9rem; height: 4px; border-radius: 9px; background: var(--color-accent); transform-origin: left; animation: progress 1.2s ease-in-out both; }
+@keyframes splash-out { to { opacity: 0; visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .splash { display: none; } }
+
+/* Ficha del lote en celular: sube desde abajo */
+@keyframes sheet-up { from { translate: 0 100%; } }
+@media (max-width: 639px) { dialog.sheet[open] { animation: sheet-up 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); } }

@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "guide-001",
+      "title": "Visite el terreno",
+      "text": "Recorra el lote, vea los accesos y, si puede, vaya también después de una lluvia."
+    },
+    {
+      "id": "guide-002",
+      "title": "Revise la propiedad",
+      "text": "Pida el folio o título y verifíquelo en el registro de propiedad (en Bolivia, Derechos Reales)."
+    },
+    {
+      "id": "guide-003",
+      "title": "Confirme el plano aprobado",
+      "text": "Compruebe en el municipio que la urbanización y el manzano estén aprobados."
+    },
+    {
+      "id": "guide-004",
+      "title": "Mida su lote",
+      "text": "Confirme frente, fondo, superficie y colindancias en el plano y en el lugar."
+    },
+    {
+      "id": "guide-005",
+      "title": "Pregunte por los servicios",
+      "text": "Agua, energía, alcantarillado y calles: qué existe hoy y qué está solo previsto."
+    },
+    {
+      "id": "guide-006",
+      "title": "Todo por escrito",
+      "text": "Precio, forma de pago, plazos y entrega deben figurar en un contrato. Consulte a un abogado."
+    }
+  ]
+}

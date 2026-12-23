@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "id": "nav-001",
+      "label": "Inicio",
+      "href": "/",
+      "icon": "bx-home-alt",
+      "mobileBar": true
+    },
+    {
+      "id": "nav-002",
+      "label": "Nosotros",
+      "href": "/nosotros",
+      "icon": "bx-group",
+      "mobileBar": false
+    },
+    {
+      "id": "nav-003",
+      "label": "Proyecto",
+      "href": "/proyecto",
+      "icon": "bx-map-alt",
+      "mobileBar": true
+    },
+    {
+      "id": "nav-004",
+      "label": "Lotes",
+      "href": "/lotes",
+      "icon": "bx-grid-alt",
+      "mobileBar": true
+    },
+    {
+      "id": "nav-005",
+      "label": "Galería",
+      "href": "/galeria",
+      "icon": "bx-images",
+      "mobileBar": true
+    },
+    {
+      "id": "nav-006",
+      "label": "Ubicación",
+      "href": "/ubicacion",
+      "icon": "bx-map",
+      "mobileBar": false
+    },
+    {
+      "id": "nav-008",
+      "label": "Ayuda",
+      "href": "/ayuda",
+      "icon": "bx-help-circle",
+      "mobileBar": false
+    },
+    {
+      "id": "nav-007",
+      "label": "Contacto",
+      "href": "/contacto",
+      "icon": "bx-chat",
+      "mobileBar": true
+    }
+  ]
+}

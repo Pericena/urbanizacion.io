@@ -1,0 +1,12 @@
+{
+  "categories": [
+    { "id": "gallery-cat-001", "name": "Terreno y caminos" },
+    { "id": "gallery-cat-002", "name": "Entorno" }
+  ],
+  "items": [
+    { "id": "gallery-img-001", "type": "image", "categoryId": "gallery-cat-001", "src": "/images/gallery/aerea-caminos-y-lotes.webp", "width": 1600, "height": 900, "title": "Caminos entre las áreas despejadas", "description": "Vista aérea de los caminos abiertos y la vegetación.", "alt": "Vista aérea de un terreno despejado con caminos de tierra, árboles y campos verdes", "featured": true },
+    { "id": "gallery-img-002", "type": "image", "categoryId": "gallery-cat-001", "src": "/images/gallery/aerea-terreno-y-vecindario.webp", "width": 1600, "height": 900, "title": "Terreno y vecindario", "description": "El terreno despejado junto a viviendas cercanas.", "alt": "Vista aérea de un terreno con caminos, junto a casas de techos rojos", "featured": true },
+    { "id": "gallery-img-003", "type": "image", "categoryId": "gallery-cat-002", "src": "/images/gallery/aerea-entorno-urbano.webp", "width": 1600, "height": 900, "title": "La ciudad en el horizonte", "description": "El entorno verde con edificaciones a lo lejos.", "alt": "Vista aérea de vegetación densa y un terreno despejado, con una ciudad al fondo", "featured": true },
+    { "id": "gallery-img-004", "type": "image", "categoryId": "gallery-cat-002", "src": "/images/gallery/aerea-panorama-accesos.webp", "width": 1600, "height": 900, "title": "Panorama de la zona", "description": "Vías de tierra, viviendas y vegetación de la zona.", "alt": "Panorama aéreo de calles de tierra, casas y bosque hasta el horizonte", "featured": true }
+  ]
+}

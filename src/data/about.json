@@ -1,0 +1,34 @@
+{
+  "id": "about-001",
+  "heroImageId": "gallery-img-004",
+  "presentation": {
+    "id": "about-sec-001",
+    "title": "Presentación",
+    "text": "Urbanización La Esperanza es un proyecto de terrenos en un entorno de vegetación abundante. Este sitio reúne la información del proyecto a medida que se confirma.",
+    "published": true
+  },
+  "history": { "id": "about-sec-002", "title": "Historia", "text": "", "published": false },
+  "mission": {
+    "id": "about-sec-003",
+    "title": "Misión",
+    "text": "Ofrecer a las familias terrenos con información clara y acompañamiento en cada paso de la compra.",
+    "published": false
+  },
+  "vision": {
+    "id": "about-sec-004",
+    "title": "Visión",
+    "text": "Ser un barrio donde crezcan hogares en armonía con la vegetación que lo rodea.",
+    "published": false
+  },
+  "philosophy": {
+    "id": "about-sec-005",
+    "title": "Filosofía del proyecto",
+    "text": "Crecer sin perder el verde: cada hogar empieza por un terreno bien conocido.",
+    "published": false
+  },
+  "values": [
+    { "id": "value-001", "title": "Transparencia", "text": "Publicar solo información verificada.", "published": false },
+    { "id": "value-002", "title": "Cercanía", "text": "Atender consultas de forma directa.", "published": false },
+    { "id": "value-003", "title": "Respeto por el entorno", "text": "Cuidar la vegetación existente.", "published": false }
+  ]
+}

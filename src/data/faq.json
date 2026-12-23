@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "faq-001",
+      "question": "¿Cuánto cuesta un lote?",
+      "answer": "Los precios todavía no están publicados. Pídalos al equipo y solicite que se los entreguen por escrito.",
+      "published": true
+    },
+    {
+      "id": "faq-002",
+      "question": "¿Dónde queda el terreno?",
+      "answer": "La dirección exacta aún no está publicada. Solicítela antes de visitar.",
+      "published": true
+    },
+    {
+      "id": "faq-003",
+      "question": "¿Puedo visitar el terreno?",
+      "answer": "Puede preparar su solicitud de visita en esta misma página y enviarla al equipo.",
+      "published": true
+    },
+    {
+      "id": "faq-004",
+      "question": "¿Qué servicios básicos tiene?",
+      "answer": "La información de agua, energía y alcantarillado aún no está documentada. Pregunte por cada uno antes de comprar.",
+      "published": true
+    },
+    {
+      "id": "faq-005",
+      "question": "¿Hay pago a plazos?",
+      "answer": "No hay condiciones de pago publicadas. Consulte y pida el plan completo por escrito.",
+      "published": true
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "showExample": true,
+  "publicStatuses": ["available", "reserved", "sold"],
+  "blocks": [],
+  "lots": []
+}

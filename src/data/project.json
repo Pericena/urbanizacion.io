@@ -1,0 +1,12 @@
+{
+  "id": "project-001",
+  "heroImageId": "gallery-img-002",
+  "summary": "Un terreno llano rodeado de vegetación, con caminos abiertos entre los espacios despejados y viviendas en los alrededores.",
+  "sections": [
+    { "id": "project-sec-001", "title": "Infraestructura", "icon": "bx-building-house", "items": [], "published": false },
+    { "id": "project-sec-002", "title": "Planificación", "icon": "bx-map-alt", "items": [], "published": false },
+    { "id": "project-sec-003", "title": "Servicios", "icon": "bx-plug", "items": [], "published": false },
+    { "id": "project-sec-004", "title": "Áreas verdes", "icon": "bx-leaf", "items": [], "published": false },
+    { "id": "project-sec-005", "title": "Accesos", "icon": "bx-trip", "items": [], "published": false }
+  ]
+}
