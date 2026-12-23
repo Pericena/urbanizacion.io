@@ -103,8 +103,10 @@ export function LocationBlock() {
     ["Dirección", location.address],
   ].filter((f): f is [string, string] => Boolean(f[1]));
   const c = location.coordinates;
+  const office = location.office;
+  const pin = c ?? office;
 
-  if (!fields.length && !c && !location.references.length && !location.access.length) {
+  if (!fields.length && !pin && !location.references.length && !location.access.length) {
     const ref = location.reference;
     return (
       <div className="grid gap-6 lg:grid-cols-2">
@@ -130,6 +132,7 @@ export function LocationBlock() {
           ))}
           {c && <div><dt className="text-sm text-muted">Coordenadas</dt><dd className="font-bold tabular-nums">{c.lat}, {c.lng}</dd></div>}
         </dl>
+        {!c && office && <p className="mt-4 text-sm text-muted">El mapa señala nuestra <strong>oficina</strong>, no el terreno. Consúltenos para visitar los lotes.</p>}
         {[["Referencias", location.references], ["Accesos", location.access]].map(([title, list]) =>
           list.length ? (
             <div key={title as string} className="mt-5">
@@ -139,11 +142,11 @@ export function LocationBlock() {
           ) : null,
         )}
       </Card>
-      {c && (
+      {pin && (
         <div>
-          <iframe title={`Mapa de ${site.name}`} loading="lazy" className="h-80 w-full rounded-3xl border border-line" src={`https://maps.google.com/maps?q=${c.lat}%2C${c.lng}&z=17&hl=es&output=embed`} />
-          <a className="mt-3 inline-flex min-h-12 items-center gap-2 rounded-full bg-accent px-6 font-bold text-ink" href={`https://www.google.com/maps/dir/?api=1&destination=${c.lat},${c.lng}`} target="_blank" rel="noopener noreferrer">
-            <i className="bx bx-navigation text-xl" aria-hidden /> Cómo llegar
+          <iframe title={c ? `Mapa de ${site.name}` : `Mapa de la oficina de ${site.name}`} loading="lazy" className="h-80 w-full rounded-3xl border border-line" src={`https://maps.google.com/maps?q=${pin.lat}%2C${pin.lng}&z=17&hl=es&output=embed`} />
+          <a className="mt-3 inline-flex min-h-12 items-center gap-2 rounded-full bg-accent px-6 font-bold text-ink" href={`https://www.google.com/maps/dir/?api=1&destination=${pin.lat},${pin.lng}`} target="_blank" rel="noopener noreferrer">
+            <i className="bx bx-navigation text-xl" aria-hidden /> {c ? "Cómo llegar" : "Cómo llegar a la oficina"}
           </a>
         </div>
       )}

@@ -43,6 +43,7 @@ export const locationSchema = z.object({
   zone: nullableText,
   address: nullableText,
   coordinates: z.object({ lat: z.number().min(-90).max(90), lng: z.number().min(-180).max(180) }).nullable(),
+  office: z.object({ lat: z.number().min(-90).max(90), lng: z.number().min(-180).max(180) }).nullable(),
   references: z.array(text),
   access: z.array(text),
   reference: z.object({ lat: z.number(), lng: z.number(), label: text }).nullable(),

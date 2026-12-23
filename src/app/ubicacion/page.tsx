@@ -7,7 +7,7 @@ export const metadata = buildMetadata("/ubicacion");
 export default function Page() {
   return (
     <>
-      <PageHero title="Ubicación" intro="Cómo llegar y qué hay alrededor." path="/ubicacion" />
+      <PageHero title="Ubicación" intro="Dónde encontrarnos y cómo visitar el terreno." path="/ubicacion" />
       <Section><LocationBlock /></Section>
     </>
   );

@@ -6,7 +6,8 @@
   "municipality": null,
   "zone": null,
   "address": null,
-  "coordinates": {
+  "coordinates": null,
+  "office": {
     "lat": -17.7319901,
     "lng": -63.1420622
   },
