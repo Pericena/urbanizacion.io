@@ -1,0 +1,15 @@
+KIT DE MARCA - URBANIZACIÓN LA ESPERANZA
+
+tablero-de-marca.png   Resumen de la marca en una imagen.
+logos-png/             Logos con fondo transparente.
+logos-svg/             Logos vectoriales (imprenta y diseño).
+redes/                 Perfil, portada, publicación e historia.
+
+Qué versión usar:
+  fondo blanco o claro  -> ...-fondo-claro
+  fondo negro u oscuro  -> ...-fondo-oscuro
+  sobre foto o color    -> ...-blanco
+  impresión a una tinta -> ...-negro
+  la-esperanza-adaptable.svg cambia solo según el modo claro u oscuro del equipo.
+
+Tipografías: Fraunces y Manrope (gratuitas, licencia SIL OFL).

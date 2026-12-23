@@ -9,7 +9,8 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "assets": "node scripts/build-assets.mjs",
-    "deploy": "node scripts/deploy.mjs"
+    "deploy": "node scripts/deploy.mjs",
+    "kit": "node scripts/build-kit.mjs"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.3.2",
