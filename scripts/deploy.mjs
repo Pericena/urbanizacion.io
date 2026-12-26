@@ -11,7 +11,10 @@ const [, owner, repo] = remote.match(/github\.com[:/]([^/]+)\/(.+?)(?:\.git)?$/)
 const base = `/${repo}`;
 const url = `https://${owner.toLowerCase()}.github.io${base}`;
 
-fs.rmSync(".next", { recursive: true, force: true });
+// Se conserva .next/dev: "npm run dev" puede estar abierto y en Windows no deja borrarla.
+for (const name of fs.existsSync(".next") ? fs.readdirSync(".next") : []) {
+  if (name !== "dev") fs.rmSync(path.join(".next", name), { recursive: true, force: true });
+}
 execSync("npx next build", { stdio: "inherit", env: { ...process.env, DEPLOY_PAGES: "1", NEXT_PUBLIC_BASE_PATH: base, NEXT_PUBLIC_SITE_URL: url } });
 fs.writeFileSync("out/.nojekyll", "");
 
