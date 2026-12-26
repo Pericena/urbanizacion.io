@@ -1,0 +1,5 @@
+:HL["/urbanizacion.io/_next/static/chunks/1n5ot3be2ynmv.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"ayuda","h":64,"c":"$Q2"}]]
+0:{"b":"RXFGUqrwIke13jwzy8SNY","t":{"t":{"s":"","h":20,"c":"$Q1"}}}

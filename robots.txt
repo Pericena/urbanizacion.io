@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://pericena.github.io/urbanizacion.io/sitemap.xml
