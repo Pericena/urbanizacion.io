@@ -31,7 +31,7 @@ export default function Page() {
           </div>
         ) : (
           <EmptyState icon="bx-file" title="Ficha técnica en preparación" text="La información de infraestructura, servicios, áreas verdes y accesos se publicará cuando esté documentada.">
-            <ConsultButton label="Preguntar por el proyecto" />
+            <ConsultButton label="Preguntar por el proyecto" message="Hola, quiero información técnica sobre Urbanización La Esperanza." />
           </EmptyState>
         )}
       </Section>

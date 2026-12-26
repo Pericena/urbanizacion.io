@@ -39,19 +39,3 @@ export function VisitForm({ whatsapp, siteName }: { whatsapp: string | null; sit
     </form>
   );
 }
-
-export function AreaCalculator() {
-  const [front, setFront] = useState("");
-  const [depth, setDepth] = useState("");
-  const area = Number(front) * Number(depth);
-  return (
-    <div className="rounded-3xl border border-line bg-white p-6">
-      <div className="grid gap-4 sm:grid-cols-2">
-        <Input label="Frente (m)" type="number" min="0" inputMode="decimal" value={front} onChange={(e) => setFront(e.target.value)} />
-        <Input label="Fondo (m)" type="number" min="0" inputMode="decimal" value={depth} onChange={(e) => setDepth(e.target.value)} />
-      </div>
-      <p aria-live="polite" className="mt-4 text-3xl font-bold tabular-nums text-brand">{area > 0 ? `${area.toLocaleString("es-BO", { maximumFractionDigits: 2 })} m²` : "— m²"}</p>
-      <p className="mt-1 text-sm text-muted">Cálculo para terrenos rectangulares.</p>
-    </div>
-  );
-}

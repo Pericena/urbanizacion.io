@@ -1,5 +1,5 @@
 import { JsonLd, PageHero } from "@/components/blocks";
-import { AreaCalculator, VisitForm } from "@/components/help-tools";
+import { VisitForm } from "@/components/help-tools";
 import { Section, SectionTitle } from "@/components/ui";
 import { contact, faq, guide, site } from "@/lib/data";
 import { buildMetadata } from "@/lib/seo";
@@ -36,10 +36,6 @@ export default function Page() {
       <Section id="visita" className="scroll-mt-20">
         <SectionTitle title="Solicite una visita" />
         <VisitForm whatsapp={contact.whatsapp} siteName={site.name} />
-      </Section>
-      <Section className="bg-white">
-        <SectionTitle title="Calculadora de superficie" />
-        <AreaCalculator />
       </Section>
     </>
   );

@@ -27,9 +27,9 @@ export function GalleryGrid({ items, categories = [] }: { items: GalleryItem[]; 
           ))}
         </div>
       )}
-      <ul className="columns-2 gap-3 sm:gap-4 lg:columns-3">
+      <ul key={category} className="gallery columns-2 gap-3 sm:gap-4 lg:columns-3">
         {visible.map((item, i) => (
-          <li key={item.id} className="mb-3 break-inside-avoid sm:mb-4">
+          <li key={item.id} className="gallery-item mb-3 break-inside-avoid sm:mb-4">
             <button type="button" onClick={() => setIndex(i)} style={{ aspectRatio: `${item.width} / ${item.height}` }} className="group relative block w-full overflow-hidden rounded-2xl text-left sm:rounded-3xl" aria-label={`Ampliar: ${item.title}`}>
               <Image src={item.poster ?? item.src} alt={item.alt} fill sizes="(max-width: 1024px) 50vw, 360px" className="object-cover transition-transform duration-500 group-hover:scale-105" />
               <span className="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/75 to-transparent p-3 pt-10 text-sm font-bold text-white sm:p-4 sm:pt-10 sm:text-base">

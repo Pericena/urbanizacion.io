@@ -50,11 +50,18 @@ dialog::backdrop { background: rgb(17 26 19 / 0.92); }
 
 /* Aparición al desplazarse (si el navegador no lo soporta, el contenido se ve normal) */
 @supports (animation-timeline: view()) {
-  main section > div > *:not(dialog) {
+  main section > div > *:not(dialog, .gallery), .gallery-item {
     animation: rise linear both;
     animation-timeline: view();
     animation-range: entry 0% entry 30%;
   }
+}
+
+/* Galería: entrada escalonada al cambiar de filtro y relieve al pasar el cursor */
+@keyframes pop { from { opacity: 0; scale: 0.92; } }
+.gallery { animation: pop 0.4s ease-out backwards; }
+@media (hover: hover) {
+  .gallery-item > button:hover { translate: 0 -4px; box-shadow: var(--shadow-soft); }
 }
 
 /* Botones, enlaces y tarjetas */
@@ -95,10 +102,10 @@ details[open] > p { animation: drop 0.3s ease-out; }
 .hero { background: var(--color-ink) !important; animation: none !important; }
 
 /* Pantalla de bienvenida */
-.splash { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.4rem; text-align: center; background: var(--color-canvas); animation: splash-out 0.45s ease 1.2s forwards; }
+.splash { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.4rem; text-align: center; background: var(--color-canvas); animation: splash-out 0.25s ease 0.5s forwards; }
 html[data-seen] .splash { display: none; }
 .splash img { width: 7rem; height: 7rem; animation: rise 0.6s ease-out backwards; }
-.splash-bar { margin-top: 1.2rem; width: 9rem; height: 4px; border-radius: 9px; background: var(--color-accent); transform-origin: left; animation: progress 1.2s ease-in-out both; }
+.splash-bar { margin-top: 1.2rem; width: 9rem; height: 4px; border-radius: 9px; background: var(--color-accent); transform-origin: left; animation: progress 0.5s ease-in-out both; }
 @keyframes splash-out { to { opacity: 0; visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { .splash { display: none; } }
 

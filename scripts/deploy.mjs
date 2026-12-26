@@ -3,6 +3,7 @@ import { execFileSync, execSync } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import sharp from "sharp";
 
 const git = (args, cwd) => execFileSync("git", args, { cwd, encoding: "utf8" }).trim();
 const remote = git(["remote", "get-url", "origin"]);
@@ -13,6 +14,14 @@ const url = `https://${owner.toLowerCase()}.github.io${base}`;
 fs.rmSync(".next", { recursive: true, force: true });
 execSync("npx next build", { stdio: "inherit", env: { ...process.env, DEPLOY_PAGES: "1", NEXT_PUBLIC_BASE_PATH: base, NEXT_PUBLIC_SITE_URL: url } });
 fs.writeFileSync("out/.nojekyll", "");
+
+// Copias reducidas para que el celular no descargue las fotos grandes (ver src/lib/image-loader.ts).
+for (const file of fs.readdirSync("out/images/gallery").filter((f) => f.endsWith(".webp"))) {
+  const full = `out/images/gallery/${file}`;
+  for (const size of [480, 828]) {
+    await sharp(full).resize({ width: size, withoutEnlargement: true }).webp({ quality: 72 }).toFile(full.replace(/\.webp$/, `-${size}.webp`));
+  }
+}
 
 // En Windows, Next guarda la precarga en subcarpetas; el navegador la pide con puntos.
 for (const entry of fs.readdirSync("out", { recursive: true, withFileTypes: true })) {
