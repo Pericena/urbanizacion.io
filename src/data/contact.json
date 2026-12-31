@@ -1,6 +1,10 @@
 {
   "id": "contact-001",
+<<<<<<< HEAD
   "whatsapp": "+59160920801",
+=======
+  "whatsapp": "59160920801",
+>>>>>>> 06997de (init)
   "phone": null,
   "email": "urbanizacionlaesperanza1@gmail.com",
   "address": null,
